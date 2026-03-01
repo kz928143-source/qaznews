@@ -22,5 +22,5 @@ class Adv(models.Model):
     name = models.CharField("Компания аты", max_length=255, default="Company name")
     image_url = models.CharField("URL сілтемесі", max_length=500)
 
-def __str__(self):
-    return self.name
+    def __str__(self):
+        return self.name
